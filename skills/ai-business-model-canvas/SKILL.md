@@ -1,12 +1,7 @@
 ---
 name: ai-business-model-canvas
-description: "Map complete 9-block Business Model and Lean Canvases with unit-economics stress tests. Xây dựng mô hình kinh doanh 9 khối BMC và Lean Canvas kèm kiểm chứng dòng doanh thu."
-metadata:
-  title: "AI Business Model Canvas"
-  group: "Global Bilingual"
-  target_users: "Founders, Strategists / Startup, Chủ doanh nghiệp"
-  menu_categories: ["Business"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Business Model Canvas: Map complete 9-block Business Model and Lean Canvases with unit-economics stress tests. Xây dựng mô hình kinh doanh 9 khối BMC và Lean Canvas kèm kiểm chứng dòng doanh thu.
 ---
 
 # AI Business Model Canvas
